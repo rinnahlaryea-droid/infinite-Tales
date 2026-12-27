@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Infinite Tales — original stories by rinnah. Every story has a world of its own.">
+<title>Infinite Tales | Stories by rinnah</title>
+<style>
+:root{--paper:#f6f1e8;--ink:#29251f;--muted:#746b60;--wine:#633d43;--gold:#b28d5c;--line:#dfd5c7;--white:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}
+header{border-bottom:1px solid var(--line);background:rgba(246,241,232,.96);position:sticky;top:0;z-index:5}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:1.35rem;letter-spacing:.13em;text-decoration:none;font-weight:bold}
+.brand span{display:block;font: .62rem Arial,sans-serif;letter-spacing:.25em;color:var(--muted);text-align:center;margin-top:-4px}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;font: .83rem Arial,sans-serif;color:var(--muted)}nav a:hover{color:var(--wine)}
+.hero{padding:90px 0 76px;text-align:center;background:linear-gradient(120deg,#eee5d7,#f8f4ec 55%,#e9dfd1);border-bottom:1px solid var(--line)}
+.kicker{font: .72rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--wine)}
+h1{font-size:clamp(2.7rem,7vw,5.5rem);line-height:1.05;font-weight:normal;margin:16px 0}
+.hero p{font-size:1.2rem;color:var(--muted);font-style:italic;margin:14px auto 28px;max-width:600px}
+.btn{display:inline-block;background:var(--wine);color:white;padding:12px 23px;text-decoration:none;border:1px solid var(--wine);font: .82rem Arial,sans-serif;letter-spacing:.07em}
+.btn:hover{background:#482b30}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:2.15rem;font-weight:normal;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.toolbar{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;margin:0 0 25px}
+input,select{background:var(--white);border:1px solid var(--line);padding:12px 14px;color:var(--ink);font: .95rem Arial,sans-serif;border-radius:0}
+input{flex:1;min-width:190px}select{min-width:150px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.card{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column}
+.cover{min-height:210px;padding:24px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#44363a,#795a58);color:#f8eee1}
+.cover .cover-title{font-size:2rem;line-height:1.1;letter-spacing:.06em}.cover small{display:block;font: .65rem Arial,sans-serif;letter-spacing:.22em;margin-top:14px}
+.card-body{padding:22px;display:flex;flex-direction:column;flex:1}.tag{font: .68rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--wine)}
+.card h3{font-size:1.55rem;font-weight:normal;margin:8px 0}.card p{color:var(--muted);margin:0 0 18px}.card button{margin-top:auto;align-self:flex-start;background:none;border:0;border-bottom:1px solid var(--gold);padding:7px 0;color:var(--wine);font: .82rem Arial,sans-serif;cursor:pointer}
+.empty{text-align:center;color:var(--muted);padding:30px;display:none}
+.about{background:#eee6da}.about-inner{max-width:700px;text-align:center;margin:auto}.about h2{font-weight:normal;font-size:2rem}.about p{color:var(--muted)}
+footer{background:#302a27;color:#eee5d9;padding:35px 0;text-align:center}footer p{margin:5px;color:#c9bcae;font-size:.9rem}footer .footbrand{letter-spacing:.18em}
+dialog{width:min(620px,92%);border:1px solid var(--line);padding:0;background:var(--white);color:var(--ink);box-shadow:0 20px 80px #0004}dialog::backdrop{background:#171310a8}.modal{padding:30px}.modal h2{font-weight:normal;font-size:2rem;margin:8px 0}.modal p{color:var(--muted)}.close{float:right;border:0;background:none;font-size:1.6rem;cursor:pointer}
+@media(max-width:650px){.nav{padding:13px 0;align-items:flex-start;flex-direction:column}.nav nav{gap:15px}.hero{padding:65px 0}.toolbar{flex-direction:column}input,select{width:100%}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">INFINITE TALES<span>BY RINNAH</span></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#stories">Stories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="kicker">A collection of original stories</div>
+<h1>Infinite Tales</h1>
+<p>Every story has a world of its own.</p>
+<a class="btn" href="#stories">EXPLORE THE STORIES</a>
+</div></section>
+<section id="stories"><div class="wrap">
+<div class="section-head"><div class="kicker">The library</div><h2>Stories to get lost in</h2><p>Discover original worlds, unforgettable characters and stories worth staying for.</p></div>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search stories..." aria-label="Search stories">
+<select id="category" aria-label="Filter by category"><option value="all">All categories</option><option value="Drama">Drama</option><option value="Romance">Romance</option><option value="Thriller">Thriller</option><option value="Mystery">Mystery</option><option value="Fantasy">Fantasy</option></select>
+</div>
+<div class="grid" id="storyGrid">
+<article class="card" data-title="my bro" data-category="Drama">
+<div class="cover"><div><div class="cover-title">MY<br>BRO</div><small>A STORY OF FAMILY & TRUTH</small></div></div>
+<div class="card-body"><div class="tag">Drama · In development</div><h3>MY BRO</h3><p>Two brothers separated at birth grow up in completely different worlds. When a hidden truth begins to surface, the lives they have known are changed forever.</p><button type="button" class="read" data-story="mybro">Discover this story →</button></div>
+</article>
+</div>
+<div class="empty" id="empty">No stories match your search yet. Try another title or category.</div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-inner"><div class="kicker">Behind the pages</div><h2>Meet the author</h2><p>Welcome to Infinite Tales, a home for original stories by <strong>rinnah</strong>. This is a growing collection of imagined worlds, human emotions and unforgettable journeys. Thank you for reading and being part of the story.</p></div></section>
+<section id="contact"><div class="wrap section-head"><div class="kicker">Stay connected</div><h2>Every reader is welcome</h2><p>More stories are on the way. Visit again to discover what comes next.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="footbrand">INFINITE TALES</div><p>Original stories by rinnah</p><p>© <span id="year"></span> Infinite Tales. All rights reserved.</p></div></footer>
+<dialog id="storyDialog"><div class="modal"><button class="close" id="closeDialog" aria-label="Close">×</button><div class="kicker">Original story · Drama</div><h2>MY BRO</h2><p>Two twins are separated at birth after one is believed to have died. One grows up surrounded by wealth; the other faces hardship and struggles to find his place in the world. As the past begins to catch up with the present, a buried family truth threatens to change everything.</p><p><strong>By rinnah</strong></p><p><em>This story is being prepared for publication. Chapters will appear here when they are ready.</em></p></div></dialog>
+<script>
+const search=document.getElementById('search'), category=document.getElementById('category'), cards=[...document.querySelectorAll('.card')], empty=document.getElementById('empty');
+function filterStories(){const q=search.value.trim().toLowerCase(), c=category.value;let count=0;cards.forEach(card=>{const match=(card.dataset.title+' '+card.textContent).toLowerCase().includes(q), cat=c==='all'||card.dataset.category===c;card.hidden=!(match&&cat);if(!card.hidden)count++});empty.style.display=count?'none':'block'}
+search.addEventListener('input',filterStories);category.addEventListener('change',filterStories);
+const dialog=document.getElementById('storyDialog');document.querySelectorAll('.read').forEach(btn=>btn.addEventListener('click',()=>dialog.showModal()));document.getElementById('closeDialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
